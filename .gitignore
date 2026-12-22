@@ -1,0 +1,12 @@
+# Relatórios e dados gerados localmente (não subir dados da rede)
+output/*.csv
+output/*.html
+output/*.txt
+*.log
+
+# Arquivos de sistema do Windows
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporários do VS Code
+.vscode/
